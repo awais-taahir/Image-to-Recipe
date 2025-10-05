@@ -1,0 +1,19 @@
+# Environment
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+db.sqlite3
+
+# Editor and system files
+.vscode/
+.idea/
+*.log
+
+# Media/static (optional)
+staticfiles/
+media/
